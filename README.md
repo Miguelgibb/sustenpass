@@ -15,7 +15,7 @@ This is the built game. A free hobby project: nothing is sold, there is no adver
   - [Ferrari 488 GTB 2016 HQ Interior](https://sketchfab.com/3d-models/ferrari-488-gtb-2016-hq-interior-30861f4700e5459084733f9d2ba13c49) by Nieve5677
   - [Ferrari 488 Pista](https://sketchfab.com/3d-models/ferrari-488-pista-dc4283bb1644413a9afd968ebd6e5097) by Outlaw Games, under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): not for commercial use
   - [Lamborghini Aventador SVJ](https://sketchfab.com/3d-models/lamborghini-aventador-svj-6d30b5df8de14d90a3266fb5680679a7) by Nieve5677 (wheels replaced)
-  - [Lamborghini huracan](https://sketchfab.com/3d-models/lamborghini-huracan-dc5d8c922ada44cc87d4bd4f7d147929) by jkazulyblanco
+  - [Lamborghini huracan](https://sketchfab.com/3d-models/lamborghini-huracan-dc5d8c922ada44cc87d4bd4f7d147929) by jkazulyblanco (also the base of the Huracán Performante, with a wing, tail, lip and skirts of our own)
   - [Porsche 911 GT3 2022](https://sketchfab.com/3d-models/porsche-911-gt3-2022-39df8be273464c6980171f5758bfde97) by kevin (ケビン)
   - [Porsche 918 Spyder 2015](https://sketchfab.com/3d-models/porsche-918-spyder-2015-b8d069b411804e43bccccd2e9e6fc1e7) by 3D Cars Studio
 
