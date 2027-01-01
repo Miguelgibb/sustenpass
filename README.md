@@ -18,5 +18,6 @@ This is the built game. A free hobby project: nothing is sold, there is no adver
   - [Lamborghini huracan](https://sketchfab.com/3d-models/lamborghini-huracan-dc5d8c922ada44cc87d4bd4f7d147929) by jkazulyblanco (also the base of the Huracán Performante, with a wing, tail, lip and skirts of our own)
   - [Porsche 911 GT3 2022](https://sketchfab.com/3d-models/porsche-911-gt3-2022-39df8be273464c6980171f5758bfde97) by kevin (ケビン)
   - [Porsche 918 Spyder 2015](https://sketchfab.com/3d-models/porsche-918-spyder-2015-b8d069b411804e43bccccd2e9e6fc1e7) by 3D Cars Studio
+- Program library three.js (MIT) and typeface Archivo (SIL Open Font License): full texts in [LICENSES.md](LICENSES.md)
 
 The names and badges belong to Ferrari, Lamborghini and Porsche. This game has nothing to do with them.
