@@ -2,6 +2,10 @@
 
 Fahre im Browser über Susten, Furka und Grimsel. / Drive the Susten, Furka and Grimsel passes in your browser.
 
+[![Trailer](trailer/preview.webp)](https://miguelgibb.github.io/sustenpass/trailer/)
+
+**[▶ Trailer ansehen / Watch the trailer](https://miguelgibb.github.io/sustenpass/trailer/)** (51 s, mit Ton / with sound)
+
 **https://miguelgibb.github.io/sustenpass/** (computer with a graphics card, or a recent phone; the page picks the right version by itself)
 
 This is the built game. A free hobby project: nothing is sold, there is no advertising.
